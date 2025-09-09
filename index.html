@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crop Recommendation System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>🌾 Smart Crop Advisor</h1>
+  <h2>Enter soil and weather parameters to get crop recommendations</h2>
+  
+  <form method="POST" class="form-container">
+  <div class="input-group">
+    <input class="input" type="number" step="any" name="N" placeholder="Nitrogen (N)" required />
+    <input class="input" type="number" step="any" name="P" placeholder="Phosphorus (P)" required />
+    <input class="input" type="number" step="any" name="K" placeholder="Potassium (K)" required />
+    <input class="input" type="number" step="any" name="temperature" placeholder="Temperature (°C)" required />
+    <input class="input" type="number" step="any" name="humidity" placeholder="Humidity (%)" required />
+    <input class="input" type="number" step="any" name="ph" placeholder="pH Level" required />
+    <input class="input" type="number" step="any" name="rainfall" placeholder="Rainfall (mm)" required />
+  </div>
+  <button type="submit">🌱 Get Recommendation</button>
+</form>
+
+</body>
+</html>
